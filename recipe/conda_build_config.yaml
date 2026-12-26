@@ -1,3 +1,16 @@
 ignore_version_keys:
   - root_base
   - python
+
+# Limit unused variants until conda-forge/conda-smithy#2754 or
+# conda/conda-build#6280 filters them before expansion.
+blas_impl:
+  - openblas
+clhep:
+  - None
+geant4:
+  - None
+libarrow:
+  - None
+libarrow_all:
+  - None
